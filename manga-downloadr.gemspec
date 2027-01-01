@@ -16,7 +16,7 @@ Gem::Specification.new do |gem|
   gem.add_dependency("chainable_methods", "~> 0.2.0")
   gem.add_dependency("thread", "~> 0.2.0")
 
-  gem.add_development_dependency "bundler", "~> 1.11"
+  gem.add_development_dependency "bundler", "~> 2.4"
   gem.add_development_dependency "rake", "~> 10.0"
   gem.add_development_dependency "rspec", "~> 3.4.0", ">= 3.4.0"
   gem.add_development_dependency "pry", "~> 0.10.3"

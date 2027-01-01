@@ -7,7 +7,9 @@ module MangaDownloadr
 
     def fetch
       get @root_uri do |html|
-        nodes = html.css("#listing a")
+        print "Hey"
+        nodes = html.css("#chapterlist ul li div div a")
+        print nodes
         nodes.map { |node| node["href"] }
       end
     end
